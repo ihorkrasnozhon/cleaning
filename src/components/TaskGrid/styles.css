@@ -1,0 +1,48 @@
+.task-grid-container {
+    padding: 15px 79px;
+    flex: 1;
+}
+
+.task-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.task-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 26px;
+    border-radius: 20px;
+    transition: transform 0.2s ease;
+    cursor: pointer;
+    width: 104px;
+    height: 104px;
+    box-sizing: border-box;
+}
+
+.task-card:active {
+    transform: scale(0.95);
+}
+
+.task-card.green {
+    background-color: #bceed5;
+}
+
+.task-card.orange {
+    background-color: #f8dfc5;
+}
+
+.task-name {
+    margin-top: 6px;
+    color: #1877F2;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.task-icon svg {
+    width: 40px;
+    height: 40px;
+}
