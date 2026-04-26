@@ -4,10 +4,17 @@
     background-color: #027cff;
     color: white;
     font-size: 19px;
-    font-family: Poppins, monospace;
+    font-family: Poppins, sans-serif;
     font-weight: 600;
     border-radius: 20px;
     border: none;
-    margin-top: 10px;
-    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 4px 15px rgba(2, 124, 255, 0.3);
+    cursor: pointer;
+}
+
+.finish-button-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 30px 0;
 }
