@@ -1,13 +1,13 @@
-.page-container{
-    margin: 10px ;
-    width: 375px;
-    height: 812px;
-    background-color: white;
-    border-radius: 50px;
-    border: 1px solid black;
-    display: flex;
-    flex-direction: column;
-}
+/*.page-container{*/
+/*    margin: 10px ;*/
+/*    width: 375px;*/
+/*    height: 812px;*/
+/*    background-color: white;*/
+/*    border-radius: 50px;*/
+/*    border: 1px solid black;*/
+/*    display: flex;*/
+/*    flex-direction: column;*/
+/*}*/
 .content-wrapper {
     flex: 1;
 }
