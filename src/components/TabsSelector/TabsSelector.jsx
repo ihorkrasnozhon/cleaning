@@ -47,7 +47,7 @@ export default function TabsSelector() {
                     '& .MuiTabScrollButton-root': {
                         width: '20px',
                         transition: 'color 0.3s',
-                        color: 'black',
+                        color: 'primary.black',
                         '&.Mui-disabled': {
                             opacity: 1,
                             color: '#ccc',
@@ -63,19 +63,10 @@ export default function TabsSelector() {
                             key={label}
                             label={label}
                             sx={{
-                                marginRight: 1,
-                                textTransform: 'none',
-                                minHeight: '36px',
-                                borderRadius: '18px',
-                                fontWeight: 600,
-                                fontSize: '13px',
-                                color: '#1877F2',
-                                border: '1px solid #e0e0e0',
-                                bgcolor: completed ? '#bceed5' : '#f8dfc5',
+                                bgcolor: completed ? 'success.lime' : 'inprocess.light',
 
                                 '&.Mui-selected': {
-                                    color: '#fff',
-                                    bgcolor: completed ? '#2e7d32' : '#e39041',
+                                    bgcolor: completed ? 'success.main' : 'inprocess.main',
                                     border: completed ? '1px solid #2e7d32' : '1px solid #e39041',
                                 },
                             }}
@@ -90,6 +81,7 @@ export default function TabsSelector() {
                 tabIndex={tabValue}
                 checked={checked}
                 onToggle={handleToggle}
+                label={places[tabValue]}
             />
         </Box>
     );
