@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b0a305ea.css",
+    "main.js": "/static/js/main.3c918571.js",
+    "static/js/453.ef6f4989.chunk.js": "/static/js/453.ef6f4989.chunk.js",
+    "static/media/avatar.jpg": "/static/media/avatar.bae1c2e5ee651e052f94.jpg",
+    "static/media/Room.svg": "/static/media/Room.89029fabfd4eec5eef36ff06dca15caf.svg",
+    "static/media/Extra.svg": "/static/media/Extra.4c948193b96b72220effce46d516596e.svg",
+    "static/media/Laundry.svg": "/static/media/Laundry.156247221aad0cbe5bd82e5c0d9a57bb.svg",
+    "static/media/Bathroom.svg": "/static/media/Bathroom.3d77ed058539af97b293fc8b5f436327.svg",
+    "static/media/Outdoor.svg": "/static/media/Outdoor.e1192325d87b7895a6394fff19bdab77.svg",
+    "static/media/line.svg": "/static/media/line.8ec93af80a6b2a081736.svg",
+    "static/media/Basement.svg": "/static/media/Basement.b9b64cc1c29e589780675f4a2b4a00a6.svg",
+    "index.html": "/index.html",
+    "static/media/Bedroom.svg": "/static/media/Bedroom.f6a88bbc4eedd5faf8a0c088f2076029.svg",
+    "static/media/Kitchen.svg": "/static/media/Kitchen.829d3127b4d529215b70c67459edb276.svg",
+    "main.b0a305ea.css.map": "/static/css/main.b0a305ea.css.map",
+    "main.3c918571.js.map": "/static/js/main.3c918571.js.map",
+    "453.ef6f4989.chunk.js.map": "/static/js/453.ef6f4989.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b0a305ea.css",
+    "static/js/main.3c918571.js"
+  ]
+}
